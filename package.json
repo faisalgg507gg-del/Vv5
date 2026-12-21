@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "wrangler": "^4.176.0"
+  },
+  "devDependencies": {
+    "miniflare": "^4.20260730.0"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node tests/audio.mjs && node --experimental-sqlite tests/service.mjs && node tests/runtime.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  }
+}

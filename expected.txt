@@ -1,0 +1,12 @@
+PASS angle 0 max error 5.960464477539063e-8
+PASS angle 45 max error 6.85686245560646e-8
+PASS angle 90 max error 8.940696716308594e-8
+PASS angle 180 max error 8.195638656616211e-8
+PASS angle 236 max error 5.960464477539063e-8
+PASS angle 270 max error 1.1920928955078125e-7
+PASS angle 359 max error 6.710615707561374e-8
+PASS SQLite, mailbox verification with test transport, OTP replay, account roles, device vs web, pairing expiry semantics, shared trial, concurrent denial, cancellation, activation scope, code reuse, blocking, revocation, scheduled cleanup
+PASS public R2 downloads before setup, CSP, device pairing expiry, one trial per account, payment instructions and OAuth routes with local test transport
+PASS workerd + local D1/R2, public response, verified roles, simultaneous reservations, atomic activation, block during export
+Total Upload: 20.02 KiB / gzip: 5.99 KiB
+--dry-run: exiting now.

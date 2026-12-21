@@ -1,0 +1,13 @@
+{
+  "input_sha256": "2768ac841213a7ae11d1ea7fd0f25a69b39216102dc5dd913ea6ba0f0dc57e28",
+  "architecture": "16 angular Fourier inputs, tanh 64, tanh 64, 2 x 112 FIR at 48 kHz",
+  "seed": 8395,
+  "steps": 4200,
+  "selected": 3900,
+  "train_angles": 288,
+  "validation_angles": 72,
+  "relative_squared_error": 0.0013483267975971103,
+  "validation": "Withheld angles from the same interpolated KEMAR measurement set. No listener generalization claimed.",
+  "sha256": "f38d77a4bd57b054794b9b4d37952aaaec948369bf54ef608b65ae13fd5afc02",
+  "source": "Bill Gardner and Keith Martin, MIT Media Laboratory, KEMAR normal pinna, 1994."
+}
